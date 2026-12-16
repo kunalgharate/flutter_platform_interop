@@ -1,0 +1,8 @@
+name: NativeMathBindings
+description: 'Bindings for native_math.h generated via ffigen'
+output: 'lib/ffi/native_math_bindings.g.dart'
+headers:
+  entry-points:
+    - 'android/app/src/main/cpp/native_math.h'
+  include-directives:
+    - 'android/app/src/main/cpp/native_math.h'
